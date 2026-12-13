@@ -11,7 +11,8 @@
 | 4.0.0-alpha0 | Mai 2024 | in Arbeit |
 | 4.0.0-alpha0 | August+September 2024 | Ballot |
 | 4.0.0-alpha1 | 2025 | Draft |
-| 4.0.0 | | in Vorbereitung |
+| 4.0.0 | 12.12.2006 | Final | [https://www.ihe-d.de/fhir/ImplementationGuide/ihe-de.iti.xds-vs/4.0.0/](https://www.ihe-d.de/fhir/ImplementationGuide/ihe-de.iti.xds-vs/4.0.0/)]
+
 
 ### Vorgehensweise für die erste Version
 
