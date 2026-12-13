@@ -310,3 +310,28 @@ Description: "**IHE XDS Availability Status** (ersetzen durch IHE)"
 * insert HeaderDetailRules
 
 * include codes from system http://www.ihe-d.de/fhir/CodeSystem/AvailabilityStatusCode
+
+
+
+Instance: AvailabilityStatusCode
+InstanceOf: NamingSystem
+Usage: #definition
+
+* insert HeaderNamingSystemRules
+
+* extension[+].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.identifier"
+* extension[=].valueIdentifier.system = "urn:ietf:rfc:3986"
+* extension[=].valueIdentifier.value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.20.18"
+
+* name = "AvailabilityStatusCode"
+* description = "**Verfügbarkeitsstatus** von Dokumenten"
+
+* uniqueId[+].type = #oid
+* uniqueId[=].value = "1.3.6.1.4.1.19376.3.276.1.5.18"
+* uniqueId[=].preferred = false
+* uniqueId[=].comment = "OID, aus historischen Gründen"
+
+* uniqueId[+].type = #uri
+* uniqueId[=].value = "http://www.ihe-d.de/fhir/CodeSystem/AvailabilityStatusCode"
+* uniqueId[=].preferred = true
+* uniqueId[=].comment = "Canonical"

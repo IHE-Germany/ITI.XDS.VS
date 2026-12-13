@@ -2,7 +2,7 @@
 
 CodeSystem: NichtPatientBezogeneGesundheitsversorgungCS
 Id: NichtPatientBezogeneGesundheitsversorgung
-Title: "Einrichtungsarten, nicht-patientenbezogen"
+Title: "Einrichtungsarten, nicht-patientenbezogen (CS)"
 Description: "**Einrichtungsarten** ausserhalb der patientenbezogenen Gesundheitsversorgung"
 
 * ^url = "http://ihe-d.de/CodeSystems/NichtPatientBezogeneGesundheitsversorgung"
@@ -52,7 +52,7 @@ Description: "**Einrichtungsarten** ausserhalb der patientenbezogenen Gesundheit
 
 ValueSet: EinrichtungsartenNichtPatientenbezogenVS
 Id: EinrichtungsartenNichtPatientenbezogen
-Title: "Einrichtungsarten, nicht-patientenbezogen"
+Title: "Einrichtungsarten, nicht-patientenbezogen (VS)"
 Description: "**Einrichtungsarten, nicht-patientenbezogen**"
 
 * ^url = "http://www.ihe-d.de/fhir/ValueSet/EinrichtungsartenNichtPatientenbezogen"
@@ -86,6 +86,10 @@ Usage: #definition
 
 * insert HeaderNamingSystemRules
 
+* extension[+].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.identifier"
+* extension[=].valueIdentifier.system = "urn:ietf:rfc:3986"
+* extension[=].valueIdentifier.value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.20.3"
+
 //fuer r5
 //* url = "http://www.ihe-d.de/fhir/NamingSystem/EinrichtungsartenNichtPatientenbezogen"
 //* identifier.system = "urn:ietf:rfc:3986"
@@ -103,7 +107,7 @@ Usage: #definition
 //* responsible = "IHE Germany"
 
 * uniqueId[+].type = #oid
-* uniqueId[=].value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.5.3"
+* uniqueId[=].value = "1.3.6.1.4.1.19376.3.276.1.5.3"
 * uniqueId[=].preferred = false
 * uniqueId[=].comment = "OID, aus historischen Gründen"
 

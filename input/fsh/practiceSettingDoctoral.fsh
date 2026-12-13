@@ -2,7 +2,7 @@
 
 CodeSystem: FachrichtungenAerztlichCS
 Id: FachrichtungenAerztlich
-Title: "Fachrichtungen, ärztlich"
+Title: "Fachrichtungen, ärztlich (CS)"
 Description: "**Ärztliche Fachrichtungen** (Practice Setting Doctoral)"
 
 * ^url = "http://ihe-d.de/CodeSystems/AerztlicheFachrichtungen"
@@ -233,7 +233,7 @@ Description: "**Ärztliche Fachrichtungen** (Practice Setting Doctoral)"
 
 ValueSet: FachrichtungenAerztlichVS
 Id: FachrichtungenAerztlich
-Title: "Fachrichtungen, ärztlich"
+Title: "Fachrichtungen, ärztlich (VS)"
 Description: "**Fachrichtungen, ärztlich** (Practice Setting Doctoral)"
 
 * ^url = "http://www.ihe-d.de/fhir/ValueSet/FachrichtungenAerztlich"
@@ -260,6 +260,10 @@ Usage: #definition
 
 * insert HeaderNamingSystemRules
 
+* extension[+].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.identifier"
+* extension[=].valueIdentifier.system = "urn:ietf:rfc:3986"
+* extension[=].valueIdentifier.value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.20.4"
+
 //fuer r5
 //* url = "http://www.ihe-d.de/fhir/NamingSystem/FachrichtungenAerztlich"
 //* identifier.system = "urn:ietf:rfc:3986"
@@ -277,7 +281,7 @@ Usage: #definition
 //* responsible = "IHE Germany"
 
 * uniqueId[+].type = #oid
-* uniqueId[=].value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.5.4"
+* uniqueId[=].value = "1.3.6.1.4.1.19376.3.276.1.5.4"
 * uniqueId[=].preferred = false
 * uniqueId[=].comment = "OID, aus historischen Gründen"
 

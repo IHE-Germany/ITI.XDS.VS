@@ -2,7 +2,7 @@
 
 CodeSystem: VertraulichkeitenCS
 Id: Vertraulichkeiten
-Title: "Vertraulichkeiten"
+Title: "Vertraulichkeiten (CS)"
 Description: "Betroffeneneinschätzung der **Vertraulichkeitsstufe**"
 
 * ^url = "http://ihe-d.de/CodeSystems/BetroffeneneinschaetzungVertraulichkeitsstufe"
@@ -45,7 +45,7 @@ Description: "Betroffeneneinschätzung der **Vertraulichkeitsstufe**"
 
 ValueSet: VertraulichkeitenVS
 Id: Vertraulichkeiten
-Title: "Vertraulichkeiten"
+Title: "Vertraulichkeiten (VS)"
 Description: "**Vertraulichkeiten**"
 
 * ^url = "http://www.ihe-d.de/fhir/ValueSet/Vertraulichkeiten"
@@ -98,6 +98,10 @@ Usage: #definition
 
 * insert HeaderNamingSystemRules
 
+* extension[+].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.identifier"
+* extension[=].valueIdentifier.system = "urn:ietf:rfc:3986"
+* extension[=].valueIdentifier.value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.20.10"
+
 //fuer r5
 //* url = "http://www.ihe-d.de/fhir/NamingSystem/Vertraulichkeiten"
 //* identifier.system = "urn:ietf:rfc:3986"
@@ -115,7 +119,7 @@ Usage: #definition
 //* responsible = "IHE Germany"
 
 * uniqueId[+].type = #oid
-* uniqueId[=].value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.5.10"
+* uniqueId[=].value = "1.3.6.1.4.1.19376.3.276.1.5.10"
 * uniqueId[=].preferred = false
 * uniqueId[=].comment = "OID, aus historischen Gründen"
 

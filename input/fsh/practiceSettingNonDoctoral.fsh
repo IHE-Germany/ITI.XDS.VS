@@ -2,7 +2,7 @@
 
 CodeSystem: FachrichtungenNichtaerztlichCS
 Id: FachrichtungenNichtaerztlich
-Title: "Fachrichtungen, nicht-ärztlich"
+Title: "Fachrichtungen, nicht-ärztlich (CS)"
 Description: "**Nicht-ärztliche Fachrichtungen** (Practice Setting Non Doctoral)"
 
 * ^url = "http://ihe-d.de/CodeSystems/NichtaerztlicheFachrichtungen"
@@ -62,7 +62,7 @@ Description: "**Nicht-ärztliche Fachrichtungen** (Practice Setting Non Doctoral
 
 ValueSet: FachrichtungenNichtaerztlichVS
 Id: FachrichtungenNichtaerztlich
-Title: "Fachrichtungen, nicht-ärztlich"
+Title: "Fachrichtungen, nicht-ärztlich (VS)"
 Description: "**Fachrichtungen, nicht-ärztlich** (Practice Setting Non Doctoral)"
 
 * ^url = "http://www.ihe-d.de/fhir/ValueSet/FachrichtungenNichtaerztlich"
@@ -91,6 +91,10 @@ Usage: #definition
 
 * insert HeaderNamingSystemRules
 
+* extension[+].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.identifier"
+* extension[=].valueIdentifier.system = "urn:ietf:rfc:3986"
+* extension[=].valueIdentifier.value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.20.5"
+
 //fuer r5
 //* url = "http://www.ihe-d.de/fhir/NamingSystem/FachrichtungenNichtaerztlich"
 //* identifier.system = "urn:ietf:rfc:3986"
@@ -108,7 +112,7 @@ Usage: #definition
 //* responsible = "IHE Germany"
 
 * uniqueId[+].type = #oid
-* uniqueId[=].value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.5.5"
+* uniqueId[=].value = "1.3.6.1.4.1.19376.3.276.1.5.5"
 * uniqueId[=].preferred = false
 * uniqueId[=].comment = "OID, aus historischen Gründen"
 

@@ -4,7 +4,7 @@ Alias: $LOINC = http://loinc.org
 
 CodeSystem: DokumentenklassenCS
 Id: Dokumentenklassen
-Title: "Dokumentenklassen"
+Title: "Dokumentenklassen (CS)"
 Description: "**Dokumentenklassen**"
 
 * ^url = "http://ihe-d.de/CodeSystems/IHEXDSclassCode"
@@ -105,7 +105,7 @@ Die bisher mit diesem Konzept abgedeckten Dokumententypen sollten zukünftig and
 
 ValueSet: DokumentenklassenVS
 Id: Dokumentenklassen
-Title: "Dokumentenklassen"
+Title: "Dokumentenklassen (VS)"
 Description: "**Dokumentenklassen**"
 
 * ^url = "http://www.ihe-d.de/fhir/ValueSet/Dokumentenklassen"
@@ -197,6 +197,10 @@ Usage: #definition
 
 * insert HeaderNamingSystemRules
 
+* extension[+].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.identifier"
+* extension[=].valueIdentifier.system = "urn:ietf:rfc:3986"
+* extension[=].valueIdentifier.value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.20.8"
+
 //fuer r5
 //* url = "http://www.ihe-d.de/fhir/NamingSystem/Dokumentenklassen"
 //* identifier.system = "urn:ietf:rfc:3986"
@@ -217,7 +221,7 @@ Usage: #definition
 
 
 * uniqueId[+].type = #oid
-* uniqueId[=].value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.5.8"
+* uniqueId[=].value = "1.3.6.1.4.1.19376.3.276.1.5.8"
 * uniqueId[=].preferred = false
 * uniqueId[=].comment = "OID, aus historischen Gründen"
 

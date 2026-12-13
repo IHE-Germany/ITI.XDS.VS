@@ -222,6 +222,7 @@ menu:
     Vertraulichkeiten: ValueSet-Vertraulichkeiten.html
     Workflow Events: ValueSet-WorkflowEvents.html
   Naming Systems:
+    Berufe, ärztlich: NamingSystem-BerufeAerztlich.html
     Dokumenten-Warnhinweise: NamingSystem-DokumentenWarnhinweise.html
     Dokumentenklassen: NamingSystem-Dokumentenklassen.html
     Dokumententypen: NamingSystem-Dokumententypen.html
@@ -237,7 +238,7 @@ menu:
     Patientenbeziehungsrollen für Autoren: NamingSystem-PatientenbeziehungsrollenFuerAutoren.html
     Prozessrollen für Autoren: NamingSystem-ProzessrollenFuerAutoren.html
     Psychotherapeutische Qualifikationen: NamingSystem-PsychotherapeutischeQualifikationen.html
-    Qualifikationen nichtärztlicher Autoren: ValueSet-QualifikationenNichtaerztlicherAutoren.html
+    Qualifikationen nichtärztlicher Autoren: NamingSystem-QualifikationenNichtaerztlicherAutoren.html
     Qualifikatoren zahnärztlicher Autoren: NamingSystem-QualifikatorenZahnAerztekammer.html
     Vertraulichkeiten: NamingSystem-Vertraulichkeiten.html
   Artifacts: artifacts.html

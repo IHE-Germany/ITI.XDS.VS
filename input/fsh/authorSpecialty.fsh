@@ -2,7 +2,7 @@
 
 CodeSystem: FacharzttitelAerztekammerCS
 Id: FacharzttitelAerztekammer
-Title: "Facharzttitel der Ärztekammern"
+Title: "Facharzttitel der Ärztekammern (CS)"
 Description: "**Facharzttitel** der Ärztekammern"
 
 * ^url = "http://ihe-d.de/CodeSystems/FacharzttitelDerAerztekammern"
@@ -236,7 +236,7 @@ Description: "**Facharzttitel** der Ärztekammern"
 
 ValueSet: FacharzttitelAerztekammerVS
 Id: FacharzttitelAerztekammer
-Title: "Facharzttitel Ärztekammer"
+Title: "Facharzttitel Ärztekammer (VS)"
 Description: "**Facharzttitel Ärztekammer**"
 
 * ^url = "http://www.ihe-d.de/fhir/ValueSet/FacharzttitelAerztekammer"
@@ -251,7 +251,7 @@ Description: "**Facharzttitel Ärztekammer**"
 
 CodeSystem: QualifikationenNichtaerztlicherAutorenCS
 Id: QualifikationenNichtaerztlicherAutoren
-Title: "Qualifikationen nicht ärztlicher Autoren"
+Title: "Qualifikationen nicht ärztlicher Autoren (CS)"
 Description: "**Qualifikationen nicht ärztlicher Autoren**"
 
 * ^url = "http://ihe-d.de/CodeSystems/QualifikationenNichtAerztlicherAutoren"
@@ -869,7 +869,7 @@ Description: "**Qualifikationen nicht ärztlicher Autoren**"
 
 ValueSet: QualifikationenNichtaerztlicherAutorenVS
 Id: QualifikationenNichtaerztlicherAutoren
-Title: "Qualifikationen nicht ärztlicher Autoren"
+Title: "Qualifikationen nicht ärztlicher Autoren (VS)"
 Description: "**Qualifikationen nicht ärztlicher Autoren**"
 
 * ^url = "http://www.ihe-d.de/fhir/ValueSet/QualifikationenNichtaerztlicherAutoren"
@@ -887,7 +887,7 @@ Description: "**Qualifikationen nicht ärztlicher Autoren**"
 
 CodeSystem: QualifikatorenZahnAerztekammerCS
 Id: QualifikatorenZahnAerztekammer
-Title: "Qualifikatoren Zahnärztekammer"
+Title: "Qualifikatoren Zahnärztekammer (CS)"
 Description: "**Qualifikatoren Zahnärztekammer**"
 
 * ^url = "http://ihe-d.de/CodeSystems/QualifikatorenZahnaerztlicherAutoren"
@@ -944,7 +944,7 @@ Description: "**Qualifikatoren Zahnärztekammer**"
 
 ValueSet: QualifikatorenZahnAerztekammerVS
 Id: QualifikatorenZahnAerztekammer
-Title: "Qualifikatoren Zahnärztekammer"
+Title: "Qualifikatoren Zahnärztekammer (VS)"
 Description: "**Qualifikatoren Zahnärztekammer**"
 
 * ^url = "http://www.ihe-d.de/fhir/ValueSet/QualifikatorenZahnAerztekammer"
@@ -964,7 +964,7 @@ Description: "**Qualifikatoren Zahnärztekammer**"
 
 CodeSystem: BerufeAerztlichCS
 Id: BerufeAerztlich
-Title: "Berufe, ärztlich"
+Title: "Berufe, ärztlich (CS)"
 Description: "**Ärztliche Berufe**"
 
 * ^url = "http://ihe-d.de/CodeSystems/AerztlicheBerufsvarianten"
@@ -1013,7 +1013,7 @@ Description: "**Ärztliche Berufe**"
 
 ValueSet: BerufeAerztlichVS
 Id: BerufeAerztlich
-Title: "Berufe, ärztlich"
+Title: "Berufe, ärztlich (VS)"
 Description: "**Ärztliche Berufe**"
 
 * ^url = "http://www.ihe-d.de/fhir/ValueSet/BerufeAerztlich"
@@ -1031,7 +1031,7 @@ Description: "**Ärztliche Berufe**"
 
 CodeSystem: PsychotherapeutischeQualifikationenCS
 Id: PsychotherapeutischeQualifikationen
-Title: "Psychotherapeutische Qualifikationen"
+Title: "Psychotherapeutische Qualifikationen (CS)"
 Description: "**Psychotherapeutische Qualifikationen**"
 
 * ^url = "http://www.bptk.de/fhir/CodeSystem/PsychotherapeutischeQualifikationen"
@@ -1073,7 +1073,7 @@ Description: "**Psychotherapeutische Qualifikationen**"
 
 ValueSet: PsychotherapeutischeQualifikationenVS
 Id: PsychotherapeutischeQualifikationen
-Title: "Psychotherapeutische Qualifikationen"
+Title: "Psychotherapeutische Qualifikationen (VS)"
 Description: "**Psychotherapeutische Qualifikationen**"
 
 * ^url = "http://www.bptk.de/fhir/ValueSet/PsychotherapeutischeQualifikationen"
@@ -1131,6 +1131,10 @@ Usage: #definition
 
 * insert HeaderNamingSystemRules
 
+* extension[+].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.identifier"
+* extension[=].valueIdentifier.system = "urn:ietf:rfc:3986"
+* extension[=].valueIdentifier.value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.20.514"
+
 //fuer r5
 //* url = "http://www.ihe-d.de/fhir/NamingSystem/FacharzttitelAerztekammer"
 //* identifier.system = "urn:ietf:rfc:3986"
@@ -1147,7 +1151,7 @@ Usage: #definition
 //* responsible = "IHE Germany"
 
 * uniqueId[+].type = #oid
-* uniqueId[=].value = "urn:oid:1.2.276.0.76.5.514"
+* uniqueId[=].value = "1.2.276.0.76.5.514"
 * uniqueId[=].preferred = false
 * uniqueId[=].comment = "OID, canonical"
 
@@ -1169,6 +1173,10 @@ Usage: #definition
 
 * insert HeaderNamingSystemRules
 
+* extension[+].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.identifier"
+* extension[=].valueIdentifier.system = "urn:ietf:rfc:3986"
+* extension[=].valueIdentifier.value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.20.11"
+
 //fuer r5
 //* url = "http://www.ihe-d.de/fhir/NamingSystem/QualifikationenNichtaerztlicherAutoren"
 //* identifier.system = "urn:ietf:rfc:3986"
@@ -1185,7 +1193,7 @@ Usage: #definition
 //* responsible = "IHE Germany"
 
 * uniqueId[+].type = #oid
-* uniqueId[=].value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.5.11"
+* uniqueId[=].value = "1.3.6.1.4.1.19376.3.276.1.5.11"
 * uniqueId[=].preferred = false
 * uniqueId[=].comment = "OID, canonical"
 
@@ -1206,11 +1214,15 @@ Usage: #definition
 
 * insert HeaderNamingSystemRules
 
+* extension[+].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.identifier"
+* extension[=].valueIdentifier.system = "urn:ietf:rfc:3986"
+* extension[=].valueIdentifier.value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.20.492"
+
 * name = "QualifikatorenZahnAerztekammer"
 * description = "**Qualifikatoren der Zahnärztekammer**"
 
 * uniqueId[+].type = #oid
-* uniqueId[=].value = "urn:oid:1.2.276.0.76.5.492"
+* uniqueId[=].value = "1.2.276.0.76.5.492"
 * uniqueId[=].preferred = false
 * uniqueId[=].comment = "OID, canonical"
 
@@ -1232,6 +1244,10 @@ Usage: #definition
 
 * insert HeaderNamingSystemRules
 
+* extension[+].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.identifier"
+* extension[=].valueIdentifier.system = "urn:ietf:rfc:3986"
+* extension[=].valueIdentifier.value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.20.535"
+
 * name = "PsychotherapeutischeQualifikationen"
 * description = "**Psychotherapeutische Qualifikationen**"
 
@@ -1241,6 +1257,36 @@ Usage: #definition
 * uniqueId[=].comment = "neue Canonical, die auflöst"
 
 * uniqueId[+].type = #oid
-* uniqueId[=].value = "urn:oid:1.2.276.0.76.5.535"
+* uniqueId[=].value = "1.2.276.0.76.5.535"
 * uniqueId[=].preferred = false
 * uniqueId[=].comment = "OID, aus historischen Gründen"
+
+
+
+Instance: BerufeAerztlich
+InstanceOf: NamingSystem
+Usage: #definition
+
+* insert HeaderNamingSystemRules
+
+* extension[+].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.identifier"
+* extension[=].valueIdentifier.system = "urn:ietf:rfc:3986"
+* extension[=].valueIdentifier.value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.20.493"
+
+* name = "BerufeAerztlich"
+* description = "**Ärztliche Berufe**"
+
+* uniqueId[+].type = #oid
+* uniqueId[=].value = "1.2.276.0.76.5.493"
+* uniqueId[=].preferred = false
+* uniqueId[=].comment = "OID, aus historischen Gründen"
+
+* uniqueId[+].type = #uri
+* uniqueId[=].value = "http://ihe-d.de/CodeSystems/AerztlicheBerufsvarianten"
+* uniqueId[=].preferred = true
+* uniqueId[=].comment = "alte Canonical, die nicht auflöst"
+
+* uniqueId[+].type = #uri
+* uniqueId[=].value = "http://www.ihe-d.de/fhir/CodeSystem/BerufeAerztlich"
+* uniqueId[=].preferred = false
+* uniqueId[=].comment = "neue Canonical, die auflöst"

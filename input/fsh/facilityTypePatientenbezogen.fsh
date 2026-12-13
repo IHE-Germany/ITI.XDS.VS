@@ -2,7 +2,7 @@
 
 CodeSystem: PatientBezogenenGesundheitsversorgungCS
 Id: PatientBezogenenGesundheitsversorgung
-Title: "Einrichtungsarten, patientenbezogen"
+Title: "Einrichtungsarten, patientenbezogen (CS)"
 Description: "**Einrichtungsarten** der patientenbezogenen Gesundheitsversorgung"
 
 * ^url = "http://ihe-d.de/CodeSystems/PatientBezogenenGesundheitsversorgung"
@@ -28,7 +28,7 @@ Description: "**Einrichtungsarten** der patientenbezogenen Gesundheitsversorgung
 * ^identifier[=].use = #secondary
 
 * ^identifier[+].system = "urn:ietf:rfc:3986"
-* ^identifier[=].value = "http://ihe-d.de/CodeSystems/PatientbezogenenGesundheitsversorgung"
+* ^identifier[=].value = "http://ihe-d.de/CodeSystems/PatientBezogenenGesundheitsversorgung"
 * ^identifier[=].use = #official
 
 * #APD "Ambulanter Pflegedienst"
@@ -77,7 +77,7 @@ Psychotherapeutische, psychiatrische und psychosomatische Abteilungen von Kranke
 
 ValueSet: EinrichtungsartenPatientenbezogenVS
 Id: EinrichtungsartenPatientenbezogen
-Title: "Einrichtungsarten, patientenbezogen"
+Title: "Einrichtungsarten, patientenbezogen (VS)"
 Description: "**Einrichtungsarten, patientenbezogen**"
 
 * ^url = "http://www.ihe-d.de/fhir/ValueSet/EinrichtungsartenPatientenbezogen"
@@ -108,6 +108,10 @@ Usage: #definition
 
 * insert HeaderNamingSystemRules
 
+* extension[+].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.identifier"
+* extension[=].valueIdentifier.system = "urn:ietf:rfc:3986"
+* extension[=].valueIdentifier.value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.20.2"
+
 //fuer r5
 //* url = "http://www.ihe-d.de/fhir/NamingSystem/EinrichtungsartenPatientenbezogen"
 //* identifier.system = "urn:ietf:rfc:3986"
@@ -125,7 +129,7 @@ Usage: #definition
 //* responsible = "IHE Germany"
 
 * uniqueId[+].type = #oid
-* uniqueId[=].value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.5.2"
+* uniqueId[=].value = "1.3.6.1.4.1.19376.3.276.1.5.2"
 * uniqueId[=].preferred = false
 * uniqueId[=].comment = "OID, aus historischen Gründen"
 

@@ -2,7 +2,7 @@
 
 CodeSystem: PatientenbeziehungsrollenFuerAutorenCS
 Id: PatientenbeziehungsrollenFuerAutoren
-Title: "Patientenbeziehungsrollen für Autoren"
+Title: "Patientenbeziehungsrollen für Autoren (CS)"
 Description: "**Patientenbeziehungsrollen** für Autoren"
 
 * ^url = "http://ihe-d.de/CodeSystems/PatientenbeziehungsrollenFuerAutoren"
@@ -83,7 +83,7 @@ Description: "**Patientenbeziehungsrollen** für Autoren"
 
 ValueSet: PatientenbeziehungsrollenFuerAutorenVS
 Id: PatientenbeziehungsrollenFuerAutoren
-Title: "Patientenbeziehungsrollen für Autoren"
+Title: "Patientenbeziehungsrollen für Autoren (VS)"
 Description: "**Patientenbeziehungsrollen** für Autoren"
 
 * ^url = "http://www.ihe-d.de/fhir/ValueSet/PatientenbeziehungsrollenFuerAutoren"
@@ -101,7 +101,7 @@ Description: "**Patientenbeziehungsrollen** für Autoren"
 
 CodeSystem: ProzessrollenFuerAutorenCS
 Id: ProzessrollenFuerAutoren
-Title: "Prozessrollen für Autoren"
+Title: "Prozessrollen für Autoren (CS)"
 Description: "**Prozessrollen** für Autoren"
 
 * ^url = "http://ihe-d.de/CodeSystems/ProzessrollenFuerAutoren"
@@ -180,7 +180,7 @@ Description: "**Prozessrollen** für Autoren"
 
 ValueSet: ProzessrollenFuerAutorenVS
 Id: ProzessrollenFuerAutoren
-Title: "Prozessrollen für Autoren"
+Title: "Prozessrollen für Autoren (VS)"
 Description: "**Prozessrollen** für Autoren"
 
 * ^url = "http://www.ihe-d.de/fhir/ValueSet/ProzessrollenFuerAutoren"
@@ -198,7 +198,7 @@ Description: "**Prozessrollen** für Autoren"
 
 ValueSet: IHEXDSauthorRole
 Id: IHEXDSauthorRole
-Title: "IHE XDS Author Role"
+Title: "IHE XDS Author Role (VS)"
 Description: "**IHE XDS Author Role**"
 
 * ^url = "http://ihe-d.de/ValueSets/IHEXDSauthorRole"
@@ -228,6 +228,10 @@ Usage: #definition
 
 * insert HeaderNamingSystemRules
 
+* extension[+].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.identifier"
+* extension[=].valueIdentifier.system = "urn:ietf:rfc:3986"
+* extension[=].valueIdentifier.value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.20.13"
+
 //fuer r5
 //* url = "http://www.ihe-d.de/fhir/NamingSystem/ProzessrollenFuerAutoren"
 //* identifier.system = "urn:ietf:rfc:3986"
@@ -237,7 +241,7 @@ Usage: #definition
 * description = "**Prozessrolle**, die Autoren in Bezug auf den Patienten zum Zeitpunkt der Dokumentenerstellung hatten."
 
 * uniqueId[+].type = #oid
-* uniqueId[=].value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.5.13"
+* uniqueId[=].value = "1.3.6.1.4.1.19376.3.276.1.5.13"
 * uniqueId[=].preferred = false
 * uniqueId[=].comment = "OID, aus historischen Gründen"
 
@@ -259,6 +263,10 @@ Usage: #definition
 
 * insert HeaderNamingSystemRules
 
+* extension[+].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.identifier"
+* extension[=].valueIdentifier.system = "urn:ietf:rfc:3986"
+* extension[=].valueIdentifier.value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.20.14"
+
 //fuer r5
 //* url = "http://www.ihe-d.de/fhir/NamingSystem/PatientenbeziehungsrollenFuerAutoren"
 //* identifier.system = "urn:ietf:rfc:3986"
@@ -268,7 +276,7 @@ Usage: #definition
 * description = "**Beziehungsrolle**, die Autoren in Bezug auf den Patienten zum Zeitpunkt der Dokumentenerstellung hatten."
 
 * uniqueId[+].type = #oid
-* uniqueId[=].value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.5.14"
+* uniqueId[=].value = "1.3.6.1.4.1.19376.3.276.1.5.14"
 * uniqueId[=].preferred = false
 * uniqueId[=].comment = "OID, aus historischen Gründen"
 

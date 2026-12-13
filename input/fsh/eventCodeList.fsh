@@ -2,7 +2,7 @@
 
 CodeSystem: DokumentenWarnhinweiseCS
 Id: DokumentenWarnhinweise
-Title: "Dokumenten-Warnhinweise"
+Title: "Dokumenten-Warnhinweise (CS)"
 Description: "**Dokumenten-Warnhinweise**"
 
 * ^url = "http://ihe-d.de/CodeSystems/DokumentenWarnhinweise"
@@ -49,7 +49,7 @@ Description: "**Dokumenten-Warnhinweise**"
 
 ValueSet: DokumentenWarnhinweiseVS
 Id: DokumentenWarnhinweise
-Title: "Dokumenten-Warnhinweise"
+Title: "Dokumenten-Warnhinweise (VS)"
 Description: "**Warnhinweise** zu Dokumenten"
 
 * ^url = "http://www.ihe-d.de/fhir/ValueSet/DokumentenWarnhinweise"
@@ -68,7 +68,7 @@ Description: "**Warnhinweise** zu Dokumenten"
 
 CodeSystem: FallkontexteCS
 Id: Fallkontexte
-Title: "Fallkontexte bei Dokumentenerstellung"
+Title: "Fallkontexte bei Dokumentenerstellung (CS)"
 Description: "**Fallkontexte** bei Dokumentenerstellung"
 
 * ^url = "http://ihe-d.de/CodeSystems/FallkontextBeiDokumentenerstellung"
@@ -151,7 +151,7 @@ Description: "**Fallkontexte** bei Dokumentenerstellung"
 
 ValueSet: FallkontexteVS
 Id: Fallkontexte
-Title: "Fallkontexte bei Dokumentenerstellung"
+Title: "Fallkontexte bei Dokumentenerstellung (VS)"
 Description: "**Fallkontexte** bei Dokumentenerstellung"
 
 * ^url = "http://www.ihe-d.de/fhir/ValueSet/Fallkontexte"
@@ -220,6 +220,10 @@ Usage: #definition
 
 * insert HeaderNamingSystemRules
 
+* extension[+].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.identifier"
+* extension[=].valueIdentifier.system = "urn:ietf:rfc:3986"
+* extension[=].valueIdentifier.value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.20.15"
+
 //fuer r5
 //* url = "http://www.ihe-d.de/fhir/NamingSystem/EventCodeList"
 //* identifier.system = "urn:ietf:rfc:3986"
@@ -237,7 +241,7 @@ Usage: #definition
 //* responsible = "IHE Germany"
 
 * uniqueId[+].type = #oid
-* uniqueId[=].value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.5.15"
+* uniqueId[=].value = "1.3.6.1.4.1.19376.3.276.1.5.15"
 * uniqueId[=].preferred = false
 
 * uniqueId[+].type = #uri
@@ -260,6 +264,10 @@ Usage: #definition
 
 * insert HeaderNamingSystemRules
 
+* extension[+].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.identifier"
+* extension[=].valueIdentifier.system = "urn:ietf:rfc:3986"
+* extension[=].valueIdentifier.value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.20.16"
+
 //fuer r5
 //* url = "http://www.ihe-d.de/fhir/NamingSystem/Fallkontexte"
 //* identifier.system = "urn:ietf:rfc:3986"
@@ -277,7 +285,7 @@ Usage: #definition
 //* responsible = "IHE Germany"
 
 * uniqueId[+].type = #oid
-* uniqueId[=].value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.5.16"
+* uniqueId[=].value = "1.3.6.1.4.1.19376.3.276.1.5.16"
 * uniqueId[=].preferred = false
 * uniqueId[=].comment = "OID, aus historischen Gründen"
 

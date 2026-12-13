@@ -9,7 +9,7 @@
     <atom:link href="https://www.ihe-d.de/fhir/package-feed.xml" rel="self" type="application/rss+xml"/>
     <pubDate>Mon, 16 Nov 2026 16:00:00 +0100</pubDate>
     <language>de^</language>
-	<ttl>600</ttl>
+	<ttl>1440</ttl>
     <item>
       <title>ihe-de.iti.xds-vs#4.0.0</title>
       <description>IHE Germany - Value Sets für XDS, 4.0.0</description>

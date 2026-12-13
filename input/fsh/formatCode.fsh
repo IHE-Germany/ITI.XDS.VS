@@ -2,7 +2,7 @@
 
 CodeSystem: FormateCS
 Id: Formate
-Title: "Formate"
+Title: "Formate (CS)"
 Description: "Dokumenten **Formate**"
 
 * ^url = "http://ihe-d.de/CodeSystems/DeutscheDokumentenformate"
@@ -187,7 +187,7 @@ Description: "Dokumenten **Formate**"
 
 ValueSet: FormateVS
 Id: Formate
-Title: "Formate"
+Title: "Formate (VS)"
 Description: "Dokumenten **Formate**"
 
 * ^url = "http://www.ihe-d.de/fhir/ValueSet/Formate"
@@ -202,7 +202,7 @@ Description: "Dokumenten **Formate**"
 
 CodeSystem: WorkflowEventsCS
 Id: WorkflowEvents
-Title: "Workflow Events"
+Title: "Workflow Events (CS)"
 Description: "**Workflow Events**"
 
 * ^url = "http://www.ihe-d.de/fhir/CodeSystem/WorkflowEvents"
@@ -224,7 +224,7 @@ Description: "**Workflow Events**"
 * ^property[=].type = #code
 
 * ^identifier[+].system = "urn:ietf:rfc:3986"
-* ^identifier[=].value = "urn:oid:1.2.276.0.76.11.20"
+* ^identifier[=].value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.5.20"
 * ^identifier[=].use = #secondary
 
 
@@ -239,7 +239,7 @@ Description: "**Workflow Events**"
 
 ValueSet: WorkflowEventsVS
 Id: WorkflowEvents
-Title: "Workflow Events"
+Title: "Workflow Events (VS)"
 Description: "**Workflow Events**"
 
 * ^url = "http://www.ihe-d.de/fhir/ValueSet/WorkflowEvents"
@@ -294,6 +294,10 @@ Usage: #definition
 
 * insert HeaderNamingSystemRules
 
+* extension[+].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.identifier"
+* extension[=].valueIdentifier.system = "urn:ietf:rfc:3986"
+* extension[=].valueIdentifier.value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.20.6"
+
 //fuer r5
 //* url = "http://www.ihe-d.de/fhir/NamingSystem/Formate"
 //* identifier.system = "urn:ietf:rfc:3986"
@@ -311,7 +315,7 @@ Usage: #definition
 //* responsible = "IHE Germany"
 
 * uniqueId[+].type = #oid
-* uniqueId[=].value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.5.6"
+* uniqueId[=].value = "1.3.6.1.4.1.19376.3.276.1.5.6"
 * uniqueId[=].preferred = false
 * uniqueId[=].comment = "OID, aus historischen Gründen"
 
@@ -333,8 +337,17 @@ Usage: #definition
 
 * insert HeaderNamingSystemRules
 
+* extension[+].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.identifier"
+* extension[=].valueIdentifier.system = "urn:ietf:rfc:3986"
+* extension[=].valueIdentifier.value = "urn:oid:1.3.6.1.4.1.19376.3.276.1.20.20"
+
 * name = "WorkflowEvents"
 * description = "**Workflow Events**"
+
+* uniqueId[+].type = #oid
+* uniqueId[=].value = "1.3.6.1.4.1.19376.3.276.1.5.20"
+* uniqueId[=].preferred = false
+* uniqueId[=].comment = "OID, aus historischen Gründen"
 
 * uniqueId[+].type = #uri
 * uniqueId[=].value = "http://www.ihe-d.de/fhir/CodeSystem/WorkflowEvents"

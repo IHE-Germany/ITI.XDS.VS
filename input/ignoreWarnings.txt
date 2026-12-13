@@ -4,5 +4,4 @@
 # (And include comments like this justifying why)
 # See https://github.com/FHIR/sample-ig/blob/master/input/ignoreWarnings.txt for examples
 
-context [anonymous] 2:60 attribute comment isn't defined
 
