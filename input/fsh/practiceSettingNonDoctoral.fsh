@@ -10,7 +10,7 @@ Description: "**Nicht-ärztliche Fachrichtungen** (Practice Setting Non Doctoral
 
 * insert HeaderDetailRules
 
-* ^language = #de-DE
+* ^language = #de
 * ^caseSensitive = true
 * ^valueSet = "http://www.ihe-d.de/fhir/ValueSet/FachrichtungenNichtaerztlich"
 * ^hierarchyMeaning = #is-a

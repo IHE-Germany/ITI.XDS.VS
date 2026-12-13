@@ -10,7 +10,7 @@ Description: "**Facharzttitel** der Ärztekammern"
 
 * insert HeaderDetailRules
 
-* ^language = #de-DE
+* ^language = #de
 * ^caseSensitive = true
 * ^valueSet = "http://www.ihe-d.de/fhir/ValueSet/FacharzttitelAerztekammer"
 * ^hierarchyMeaning = #is-a
@@ -259,7 +259,7 @@ Description: "**Qualifikationen nicht ärztlicher Autoren**"
 
 * insert HeaderDetailRules
 
-* ^language = #de-DE
+* ^language = #de
 * ^caseSensitive = true
 * ^valueSet = "http://www.ihe-d.de/fhir/ValueSet/QualifikationenNichtaerztlicherAutoren"
 * ^hierarchyMeaning = #is-a
@@ -895,7 +895,7 @@ Description: "**Qualifikatoren Zahnärztekammer**"
 
 * insert HeaderDetailRules
 
-* ^language = #de-DE
+* ^language = #de
 * ^caseSensitive = true
 * ^valueSet = "http://www.ihe-d.de/fhir/ValueSet/QualifikatorenZahnAerztekammer"
 * ^hierarchyMeaning = #is-a
@@ -972,7 +972,7 @@ Description: "**Ärztliche Berufe**"
 
 * insert HeaderDetailRules
 
-* ^language = #de-DE
+* ^language = #de
 * ^caseSensitive = true
 * ^valueSet = "http://www.ihe-d.de/fhir/ValueSet/BerufeAerztlich"
 * ^hierarchyMeaning = #is-a
@@ -1042,7 +1042,7 @@ Description: "**Psychotherapeutische Qualifikationen**"
 * ^date = "2026-02-24"
 * ^copyright = "Bundespsychotherapeutenkammer"
 
-* ^language = #de-DE
+* ^language = #de
 * ^caseSensitive = true
 * ^valueSet = "http://www.bptk.de/fhir/ValueSet/PsychotherapeutischeQualifikationen"
 * ^hierarchyMeaning = #is-a

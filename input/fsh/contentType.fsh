@@ -10,7 +10,7 @@ Description: "**Grund der Übermittlung**"
 
 * insert HeaderDetailRules
 
-* ^language = #de-DE
+* ^language = #de
 * ^caseSensitive = false
 * ^valueSet = "http://www.ihe-d.de/fhir/ValueSet/GrundDerUebermittlung"
 * ^hierarchyMeaning = #is-a

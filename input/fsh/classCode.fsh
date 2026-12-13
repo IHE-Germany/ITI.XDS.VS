@@ -12,7 +12,7 @@ Description: "**Dokumentenklassen**"
 
 * insert HeaderDetailRules
 
-* ^language = #de-DE
+* ^language = #de
 * ^caseSensitive = true
 * ^valueSet = "http://www.ihe-d.de/fhir/ValueSet/Dokumentenklassen"
 * ^hierarchyMeaning = #is-a

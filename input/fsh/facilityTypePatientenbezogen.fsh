@@ -10,7 +10,7 @@ Description: "**Einrichtungsarten** der patientenbezogenen Gesundheitsversorgung
 
 * insert HeaderDetailRules
 
-* ^language = #de-DE
+* ^language = #de
 * ^caseSensitive = true
 * ^valueSet = "http://www.ihe-d.de/fhir/ValueSet/EinrichtungsartenPatientenbezogen"
 * ^hierarchyMeaning = #is-a

@@ -12,7 +12,7 @@ Dieses Codesystem stellt alle Properties bereit, die in von IHE Deutschland publ
 
 * insert HeaderDetailRules
 
-* ^language = #de-DE
+* ^language = #de
 * ^caseSensitive = true
 * ^compositional = false
 * ^versionNeeded = false

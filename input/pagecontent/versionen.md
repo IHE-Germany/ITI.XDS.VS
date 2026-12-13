@@ -11,6 +11,7 @@
 | 4.0.0-alpha0 | Mai 2024 | in Arbeit |
 | 4.0.0-alpha0 | August+September 2024 | Ballot |
 | 4.0.0-alpha1 | 2025 | Draft |
+| 4.0.0 | | in Vorbereitung |
 
 ### Vorgehensweise für die erste Version
 

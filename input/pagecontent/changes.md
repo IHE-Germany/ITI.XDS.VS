@@ -2,7 +2,37 @@ Diese Seite listet die vorgenommenen Änderungen für diesen Leitfaden auf, d.h.
 
 ### Aktuelle Version
 
-Die aktuelle Version ist 0.3.36
+Die aktuelle Version ist 4.0.0
+
+* Sprache: de
+  * Standardsprache des Leitfadens ist Deutsch, die Seiten liegen jetzt unter "de"
+  * language der Ressourcen von de-DE auf de geändert
+* neues Template inkl. Fixes
+  * Titel: eindeutig
+  * Download-Seite: Links korrigiert
+* OIDs gesetzt
+  * Codesystem und Value Set "OID" mit allen verwendeten OIDs hinzugefügt (OID des Codesystems: 1.3.6.1.4.1.19376.3.276.1.5.21 statt 1.3.6.1.4.1.19376.3.276.1.5.1)
+  * OIDs für die Codesysteme AvailabilityStatusCode und Property
+  * identifier: alte Angaben mit use = secondary statt old
+* NamingSystem
+  * eigene OIDs unter 1.3.6.1.4.1.19376.3.276.1.20
+  * OIDs in uniqueId ohne Präfix "urn:oid:"
+  * neu für BerufeAerztlich, AvailabilityStatusCode, Property und OID
+* formatCode
+  * neu: eDMP Adipositas (Erwachsene sowie Kinder und Jugendliche), Laborbefund v1.0, Patient Summary v1.0, Medikationsplan v1.4
+  * deprecated: Arbeitsunfähigkeitsbescheinigung v1.1, Impfausweis v1.1.0, Mutterpass v1.1.0, Kinderuntersuchungsheft v1.0.1 (Notizen, Teilnahmekarte, Untersuchungen), Pflegeüberleitungsbogen v1.0, Telemedizinisches Monitoring v1.0, Patientenkurzakte v1.0
+* Workflow Events
+  * Codes aus formatCode in ein eigenes Codesystem verschoben und auf deprecated gesetzt
+  * OID des Codesystems: 1.3.6.1.4.1.19376.3.276.1.5.20 (statt 1.2.276.0.76.11.20)
+* classCode, typeCode: LOINC Code 57016-8 mit deutscher Übersetzung, Verwendung für Einwilligungsdokumente (APPC, BPPC) beschrieben
+* languageCode: Anzeigenamen für Norwegisch (Bokmål) und Türkisch korrigiert
+* facilityType, patientenbezogen: Schreibweise der Canonical im identifier des Codesystems korrigiert
+* practiceSettingCode: Tabelle der Fachabteilungsschlüssel durch Link auf die ConceptMap ersetzt
+* Abhängigkeiten aktualisiert (ihe.formatcode.fhir 1.6.0, hl7.terminology.r4 7.5.0, kbv.all.st 1.50.0)
+* status = #active für den Leitfaden
+* Projekt-Team aktualisiert
+
+### zu Version 0.3.36
 
 * Sprachen: Anzeigenamen
 * identifier waren teilweise nicht sichtbar (contentType, facilityType, typeCode)

@@ -11,7 +11,7 @@ title: IHE Germany - Value Sets für XDS
 description: Value Sets für den Einsatz von IHE IT-I XDS in Deutschland
 status: active # draft | active | retired | unknown
 version: 4.0.0
-date: 2026-11-16
+date: 2026-12-13
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: 2026+
 copyright: Dieser Leitfaden ist lizenziert unter CC-BY-4.0.
@@ -107,6 +107,7 @@ pages:
 # http://build.fhir.org/ig/FHIR/fhir-tools-ig/branches/master/CodeSystem-ig-parameters.html
 #
 parameters:  
+  i18n-default-lang: de
   apply-version: false
   apply-jurisdiction: true
   apply-publisher: true

@@ -10,7 +10,7 @@ Description: "Betroffeneneinschätzung der **Vertraulichkeitsstufe**"
 
 * insert HeaderDetailRules
 
-* ^language = #de-DE
+* ^language = #de
 * ^caseSensitive = true
 * ^valueSet = "http://www.ihe-d.de/fhir/ValueSet/Vertraulichkeiten"
 * ^hierarchyMeaning = #is-a
